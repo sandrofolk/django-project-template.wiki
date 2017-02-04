@@ -23,5 +23,4 @@ pip freeze > requirements.txt
 pip install -r requirements-dev.txt
 python manage.py migrate
 python manage.py createsuperuser
-python manage.py runserver
 ```
