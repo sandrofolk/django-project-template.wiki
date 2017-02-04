@@ -17,7 +17,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install django
-django-admin startproject --template https://github.com/sandrofolk/django-project-template/archive/master.zip nome_do_projeto .
+django-admin startproject --template https://github.com/sandrofolk/django-project-template/archive/master.zip --extension py,env,md --name Procfile nome_do_projeto .
 pip install -r requirements.txt
 pip freeze > requirements.txt
 pip install -r requirements-dev.txt
