@@ -8,6 +8,7 @@
 4. Instale o Django.
 5. Crie o projeto.
 6. Instale as dependências.
+7. Rode o projeto.
 
 ```console
 mkdir pasta_do_projeto
@@ -20,4 +21,7 @@ django-admin startproject --template https://github.com/sandrofolk/django-projec
 pip install -r requirements.txt
 pip freeze > requirements.txt
 pip install -r requirements-dev.txt
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
 ```
